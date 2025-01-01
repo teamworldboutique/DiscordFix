@@ -199,3 +199,5 @@ sc delete название_из_первого_шага
 ## 🩷Благодарность участникам проекта
 
 💖 Отдельная благодарность разработчику [zapret2](https://github.com/bol-van/zapret2) - [bol-van](https://github.com/bol-van)
+
+_Обновлено: 26 December 2026_
